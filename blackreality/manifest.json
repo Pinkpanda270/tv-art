@@ -1,0 +1,47 @@
+{
+ "id": "tea.black.reality",
+ "version": "1.0.0",
+ "name": "The Tea: Black Reality",
+ "description": "Hand-picked Black American and Canadian reality TV. Lists only, no videos.",
+ "types": [
+  "series"
+ ],
+ "resources": [
+  "catalog"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "series",
+   "id": "big",
+   "name": "Black Reality: Big Names"
+  },
+  {
+   "type": "series",
+   "id": "wives",
+   "name": "Housewives, Wives & Money"
+  },
+  {
+   "type": "series",
+   "id": "hiphop",
+   "name": "Love, Hip Hop & Ink"
+  },
+  {
+   "type": "series",
+   "id": "baddies",
+   "name": "Baddies & Big Drama"
+  },
+  {
+   "type": "series",
+   "id": "love",
+   "name": "Love, Marriage & Dating"
+  },
+  {
+   "type": "series",
+   "id": "family",
+   "name": "Famous Families"
+  }
+ ]
+}
